@@ -1,0 +1,14 @@
+# C7 结构化课程定义（由 freeze-course-content.mjs 生成，v1.0 冻结）
+id: C7
+title: "内容传播（Content Distribution）"
+difficulty: 
+brief: "做一次内容传播实战：选题、产出、发布、用数据复盘传播效果。"
+objective:
+  - "完成选题与受众分析"
+  - "产出高质量内容并发布"
+  - "建立数据追踪"
+  - "复盘传播效果并迭代"
+deliverables_pattern: "*文章标题*,*数据截图*,*AI日志*"
+deadline: 2026-12-31T23:59
+platform_challenge_id: ch-20260717031536-sfz852
+source_md: CHALLENGE.md

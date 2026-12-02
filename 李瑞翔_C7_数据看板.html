@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C7 传播数据看板</title>
+<style>
+ body{margin:0;padding:28px 16px 60px;background:#f6f8fb;color:#1a1a1a;
+      font-family:-apple-system,"Microsoft YaHei",sans-serif;line-height:1.7}
+ .wrap{max-width:760px;margin:0 auto}
+ h1{font-size:24px;margin:0 0 6px}
+ .meta{color:#6b7480;font-size:13px;margin-bottom:22px}
+ .card{background:#fff;border:1px solid #e6eaee;border-radius:14px;padding:18px 20px;margin-bottom:18px}
+ h2{font-size:17px;margin:0 0 12px;color:#2f6fed}
+ table{width:100%;border-collapse:collapse;font-size:13px}
+ th,td{padding:8px 6px;border-bottom:1px solid #eef1f4;text-align:left}
+ th{color:#6b7480;font-weight:600;font-size:12px}
+ td:nth-child(n+4),th:nth-child(n+4){text-align:right}
+ .bar{display:flex;align-items:center;gap:10px;margin:9px 0;font-size:13px}
+ .lbl{width:112px;color:#3c454e;flex:none}
+ .track{flex:1;height:12px;background:#eef2f8;border-radius:6px;overflow:hidden}
+ .track i{display:block;height:100%;background:linear-gradient(90deg,#2f6fed,#6ea0ff);border-radius:6px}
+ .val{width:52px;text-align:right;color:#2f6fed;font-weight:700;flex:none}
+ .empty{color:#8a939d;font-size:13px;margin:6px 0 0}
+ .kpi{display:flex;gap:12px;flex-wrap:wrap}
+ .kpi div{flex:1;min-width:150px;background:#f7f9fc;border-radius:12px;padding:14px 16px}
+ .kpi b{display:block;font-size:26px;color:#2f6fed}
+ .kpi span{font-size:12px;color:#6b7480}
+ code{background:#eef2f8;padding:1px 5px;border-radius:4px;font-size:12px}
+</style></head><body><div class="wrap">
+<h1>C7 传播数据看板</h1>
+<div class="meta">数据源：<code>李瑞翔_C7_数据记录表.csv</code>（公众号后台 / 知乎后台人工回填）　·　
+生成时间：2026-12-02 18:04　·　已回填快照：0/9</div>
+
+<div class="card"><h2>概览</h2>
+<div class="kpi">
+  <div><b>3</b><span>篇内容（公众号 + 知乎）</span></div>
+  <div><b>3</b><span>个快照时间点（24h / 72h / 7d）</span></div>
+  <div><b>0</b><span>条已回填记录</span></div>
+</div></div>
+
+<div class="card"><h2>传播曲线：阅读量</h2>
+<p class="empty">还没有回填数据。发布后 24 小时，把公众号后台的阅读/在看/点赞/分享/留言填进 CSV，再重跑 <code>python 工具/c7_data.py report</code>，这里就会出现传播曲线。</p>
+</div>
+
+<div class="card"><h2>明细</h2>
+<table><thead><tr><th>文章</th><th>平台</th><th>快照</th><th>阅读</th><th>在看</th>
+<th>点赞</th><th>分享</th><th>留言</th><th>记录时间</th><th>备注</th></tr></thead>
+<tbody><tr><td>文章1</td><td>公众号</td><td>24h</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>待回填</td><td>待发布</td></tr>
+<tr><td>文章1</td><td>公众号</td><td>72h</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>待回填</td><td>待发布</td></tr>
+<tr><td>文章1</td><td>公众号</td><td>7d</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>待回填</td><td>待发布</td></tr>
+<tr><td>文章2</td><td>公众号</td><td>24h</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>待回填</td><td>待发布</td></tr>
+<tr><td>文章2</td><td>公众号</td><td>72h</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>待回填</td><td>待发布</td></tr>
+<tr><td>文章2</td><td>公众号</td><td>7d</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>待回填</td><td>待发布</td></tr>
+<tr><td>文章2-知乎</td><td>知乎</td><td>24h</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>待回填</td><td>待发布</td></tr>
+<tr><td>文章2-知乎</td><td>知乎</td><td>72h</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>待回填</td><td>待发布</td></tr>
+<tr><td>文章2-知乎</td><td>知乎</td><td>7d</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>待回填</td><td>待发布</td></tr></tbody></table>
+</div>
+
+<div class="meta">说明：本页由 <code>工具/c7_data.py report</code> 生成，数字全部来自 CSV，没有手工画图；
+未回填的位置显示为"—"，不会用 0 或估算值填充。</div>
+</div></body></html>
